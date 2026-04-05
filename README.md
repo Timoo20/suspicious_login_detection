@@ -2,7 +2,7 @@
 
 ## Summary
 
-This project builds a machine‑learning classifier that detects suspicious login sessions based on user behaviour features. It uses a publicly available Kaggle dataset designed for anomaly detection in authentication patterns. :contentReference[oaicite:2]{index=2}
+This project builds a machine‑learning classifier that detects suspicious login sessions based on user behaviour features. It uses a publicly available Kaggle dataset designed for anomaly detection in authentication patterns.
 
 ## Features Used
 
