@@ -8,7 +8,7 @@ import mlflow.sklearn
 # ----------------------------
 # Load Dataset
 # ----------------------------
-data = pd.read_csv("data/login_data.csv")  # make sure path is correct
+data = pd.read_csv("data/user_behavior_data.csv")  # make sure path is correct
 
 X = data.drop("label", axis=1)
 y = data["label"]
@@ -48,7 +48,7 @@ with mlflow.start_run():  # Start MLflow tracking run
     mlflow.log_param("n_estimators", 100)
     mlflow.log_param("max_depth", None)
     mlflow.log_metric("accuracy", acc)
-    mlflow.log_artifact("data/login_data.csv")  # log dataset used
+    mlflow.log_artifact("data/user_behavior_data.csv")  # log dataset used
 
     # Log the trained model
     mlflow.sklearn.log_model(model, "suspicious_login_model")

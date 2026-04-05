@@ -21,7 +21,7 @@ The project is fully integrated with **MLflow**, enabling experiment tracking, m
 
 ## Dataset
 
-The dataset is stored in `data/login_data.csv` and includes the following columns:
+The dataset is stored in `data/user_behavior_data.csv` and includes the following columns:
 
 | Column           | Description                                |
 |------------------|--------------------------------------------|
